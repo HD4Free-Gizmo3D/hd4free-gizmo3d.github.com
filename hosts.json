@@ -1786,3 +1786,10 @@
 {"ipv4":"178.22.121.139","hostname":"jointoportal.com","ipv6":"","company":"","country":"","notes":"Port 25"}
 {"ipv4":"193.32.209.236","hostname":"193-32-209-236.infrawat.ch","ipv6":"","company":"","country":"","notes":"Port 25"}
 {"ipv4":"104.28.153.18","hostname":"","ipv6":"","company":"","country":"","notes":"Port 25"}
+{"ipv4":"209.52.133.89","hostname":"nat-209-52-133-89.wireless.telus.com","ipv6":"","company":"","country":"","notes":"Port 143"}
+{"ipv4":"209.52.132.137","hostname":"nat-209-52-133-137.wireless.telus.com","ipv6":"","company":"","country":"","notes":"Port 143"}
+{"ipv4":"209.52.133.84","hostname":"nat-209-52-133-84.wireless.telus.com","ipv6":"","company":"","country":"","notes":"Port 143"}
+{"ipv4":"209.52.132.167","hostname":"nat-209-52-132-167.wireless.telus.com","ipv6":"","company":"","country":"","notes":"Port 143"}
+{"ipv4":"59.89.114.128","hostname":"","ipv6":"","company":"","country":"","notes":"Port 465 587 995"}
+{"ipv4":"137.184.164.195","hostname":"","ipv6":"","company":"","country":"","notes":"Port 995"}
+{"ipv4":"68.183.193.135","hostname":"","ipv6":"","company":"","country":"","notes":"Port 587"}
