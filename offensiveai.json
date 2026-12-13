@@ -2246,3 +2246,6 @@
 {"ipv4":"104.248.167.239","hostname":"","ipv6":"","company":"","country":"","notes":"NemesIIS"}
 {"ipv4":"64.227.29.156","hostname":"","ipv6":"","company":"","country":"","notes":"NemesIIS"}
 {"ipv4":"38.33.137.168","hostname":"","ipv6":"","company":"","country":"","notes":"Cobalt Strike Beacon C2"}
+{"ipv4":"193.143.1.163","hostname":"","ipv6":"","company":"","country":"","notes":"NemesIIS Encryptors"}
+{"ipv4":"192.163.172.224","hostname":"","ipv6":"","company":"","country":"","notes":"NemesIIS Encryptors"}
+{"ipv4":"180.71.194.241","hostname":"","ipv6":"","company":"","country":"","notes":"NemesIIS Encryptors"}
