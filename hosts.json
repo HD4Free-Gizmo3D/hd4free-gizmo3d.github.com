@@ -1832,3 +1832,5 @@
 {"ipv4":"180.94.74.150","hostname":"","ipv6":"","company":"","country":"","notes":"Port 25"}
 {"ipv4":"101.13.5.28","hostname":"","ipv6":"","company":"","country":"","notes":"Port 25"}
 {"ipv4":"51.79.63.243","hostname":"ip243.ip-51-79-63.net","ipv6":"","company":"","country":"","notes":"Port 80"}
+{"ipv4":"143.198.36.248","hostname":"","ipv6":"","company":"","country":"","notes":"Port 25 110 993"}
+{"ipv4":"201.79.159.76","hostname":"","ipv6":"","company":"","country":"","notes":"Port 25 110 993"}
