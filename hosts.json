@@ -1847,3 +1847,5 @@
 {"ipv4":"104.28.152.169","hostname":"","ipv6":"","company":"","country":"","notes":"Port 25"}
 {"ipv4":"207.134.122.97","hostname":"","ipv6":"","company":"","country":"","notes":"Port 143"}
 {"ipv4":"209.29.168.65","hostname":"ip5-65.eyrkonaeac04.dialup.ca.telus.com","hostname":"","ipv6":"","company":"","country":"","notes":"Port 143"}
+{"ipv4":"68.225.58.254","hostname":"wsip-68-225-58-254.pn.at.cox.net","ipv6":"","company":"","country":"","notes":"Port 25"}
+{"ipv4":"209.29.168.66","hostname":"ip5-66.eyrkonaeac04.dialup.ca.telus.com","ipv6":"","company":"","country":"","notes":"Port 143"}
